@@ -1,0 +1,5 @@
+Namespace(exp_name='modelnet40_val_run1', dataset='modelnet40', batch_size=32, test_batch_size=16, epochs=200, use_sgd=True, lr=0.001, momentum=0.9, scheduler='cos', no_cuda=False, eval=True, num_points=1024, model_path='../checkpoints/modelnet40_val_run1/models/model.t7', use_ema=False, ema_decay=0.999, num_votes=1, seed=None, val_split='../data/modelnet40_splits/stratified_90_10_seed2026.json', split_seed=2026)
+random seed is: 8962
+Using GPU : 0 from 1 devices
+Evaluate checkpoint: ../checkpoints/modelnet40_val_run1/models/model.t7; votes: 1
+Test :: test acc: 0.934360
