@@ -1,0 +1,605 @@
+Namespace(exp_name='curvenet_scanobjectnn_3', dataset='scanobjectnn', batch_size=32, test_batch_size=16, epochs=200, use_sgd=True, lr=0.001, momentum=0.9, scheduler='cos', no_cuda=False, eval=False, num_points=1024, model_path='')
+random seed is: 2396
+Using GPU : 0 from 1 devices
+Let's use1GPUs!
+Use SGD
+Train 0, loss: 2.568040, train acc: 0.316538
+Test 0, loss: 2.442615, test acc: 0.387925
+best: 0.388
+Train 1, loss: 2.222724, train acc: 0.417486
+Test 1, loss: 1.909908, test acc: 0.532963
+best: 0.533
+Train 2, loss: 1.991689, train acc: 0.504565
+Test 2, loss: 1.797624, test acc: 0.608258
+best: 0.608
+Train 3, loss: 1.883018, train acc: 0.575140
+Test 3, loss: 1.835003, test acc: 0.565232
+best: 0.608
+Train 4, loss: 1.799190, train acc: 0.618680
+Test 4, loss: 1.713906, test acc: 0.647120
+best: 0.647
+Train 5, loss: 1.748259, train acc: 0.645892
+Test 5, loss: 1.703350, test acc: 0.649202
+best: 0.649
+Train 6, loss: 1.718545, train acc: 0.662570
+Test 6, loss: 1.629847, test acc: 0.688064
+best: 0.688
+Train 7, loss: 1.695698, train acc: 0.672577
+Test 7, loss: 1.716983, test acc: 0.643650
+best: 0.688
+Train 8, loss: 1.648011, train acc: 0.706987
+Test 8, loss: 1.735623, test acc: 0.654060
+best: 0.688
+Train 9, loss: 1.627758, train acc: 0.715239
+Test 9, loss: 1.590932, test acc: 0.713393
+best: 0.713
+Train 10, loss: 1.595222, train acc: 0.727791
+Test 10, loss: 1.628757, test acc: 0.693269
+best: 0.713
+Train 11, loss: 1.577407, train acc: 0.742978
+Test 11, loss: 1.559635, test acc: 0.736988
+best: 0.737
+Train 12, loss: 1.560786, train acc: 0.752809
+Test 12, loss: 1.623736, test acc: 0.714781
+best: 0.737
+Train 13, loss: 1.557038, train acc: 0.759831
+Test 13, loss: 1.594774, test acc: 0.716863
+best: 0.737
+Train 14, loss: 1.528438, train acc: 0.769838
+Test 14, loss: 1.603947, test acc: 0.724150
+best: 0.737
+Train 15, loss: 1.519032, train acc: 0.774140
+Test 15, loss: 1.610364, test acc: 0.706107
+best: 0.737
+Train 16, loss: 1.519524, train acc: 0.776861
+Test 16, loss: 1.506533, test acc: 0.775156
+best: 0.775
+Train 17, loss: 1.496034, train acc: 0.793890
+Test 17, loss: 1.528421, test acc: 0.753643
+best: 0.775
+Train 18, loss: 1.484536, train acc: 0.801176
+Test 18, loss: 1.596909, test acc: 0.724150
+best: 0.775
+Train 19, loss: 1.471886, train acc: 0.805302
+Test 19, loss: 1.589135, test acc: 0.726232
+best: 0.775
+Train 20, loss: 1.467136, train acc: 0.806970
+Test 20, loss: 1.534754, test acc: 0.753990
+best: 0.775
+Train 21, loss: 1.452087, train acc: 0.814080
+Test 21, loss: 1.540203, test acc: 0.761971
+best: 0.775
+Train 22, loss: 1.438297, train acc: 0.824263
+Test 22, loss: 1.511037, test acc: 0.775850
+best: 0.776
+Train 23, loss: 1.434519, train acc: 0.822156
+Test 23, loss: 1.510521, test acc: 0.760930
+best: 0.776
+Train 24, loss: 1.427066, train acc: 0.829529
+Test 24, loss: 1.543947, test acc: 0.752255
+best: 0.776
+Train 25, loss: 1.415313, train acc: 0.836201
+Test 25, loss: 1.527977, test acc: 0.759889
+best: 0.776
+Train 26, loss: 1.412724, train acc: 0.837693
+Test 26, loss: 1.534016, test acc: 0.755378
+best: 0.776
+Train 27, loss: 1.401448, train acc: 0.847612
+Test 27, loss: 1.521634, test acc: 0.773074
+best: 0.776
+Train 28, loss: 1.391568, train acc: 0.856303
+Test 28, loss: 1.506324, test acc: 0.780708
+best: 0.781
+Train 29, loss: 1.391888, train acc: 0.853318
+Test 29, loss: 1.469924, test acc: 0.789382
+best: 0.789
+Train 30, loss: 1.382395, train acc: 0.854371
+Test 30, loss: 1.503546, test acc: 0.770645
+best: 0.789
+Train 31, loss: 1.375896, train acc: 0.857444
+Test 31, loss: 1.546161, test acc: 0.755725
+best: 0.789
+Train 32, loss: 1.364022, train acc: 0.864554
+Test 32, loss: 1.550770, test acc: 0.750520
+best: 0.789
+Train 33, loss: 1.357529, train acc: 0.872718
+Test 33, loss: 1.467948, test acc: 0.785219
+best: 0.789
+Train 34, loss: 1.360804, train acc: 0.866310
+Test 34, loss: 1.512410, test acc: 0.770298
+best: 0.789
+Train 35, loss: 1.350787, train acc: 0.873947
+Test 35, loss: 1.505615, test acc: 0.775503
+best: 0.789
+Train 36, loss: 1.339296, train acc: 0.879916
+Test 36, loss: 1.495677, test acc: 0.775503
+best: 0.789
+Train 37, loss: 1.345162, train acc: 0.873508
+Test 37, loss: 1.495325, test acc: 0.776197
+best: 0.789
+Train 38, loss: 1.331742, train acc: 0.881057
+Test 38, loss: 1.519723, test acc: 0.777238
+best: 0.789
+Train 39, loss: 1.321444, train acc: 0.889396
+Test 39, loss: 1.540198, test acc: 0.756419
+best: 0.789
+Train 40, loss: 1.330772, train acc: 0.882198
+Test 40, loss: 1.454663, test acc: 0.796669
+best: 0.797
+Train 41, loss: 1.317111, train acc: 0.890186
+Test 41, loss: 1.546164, test acc: 0.748439
+best: 0.797
+Train 42, loss: 1.313309, train acc: 0.893171
+Test 42, loss: 1.477698, test acc: 0.791117
+best: 0.797
+Train 43, loss: 1.308581, train acc: 0.895629
+Test 43, loss: 1.505621, test acc: 0.772380
+best: 0.797
+Train 44, loss: 1.305164, train acc: 0.897472
+Test 44, loss: 1.557749, test acc: 0.750520
+best: 0.797
+Train 45, loss: 1.302980, train acc: 0.899842
+Test 45, loss: 1.491466, test acc: 0.772033
+best: 0.797
+Train 46, loss: 1.298043, train acc: 0.903090
+Test 46, loss: 1.495292, test acc: 0.780014
+best: 0.797
+Train 47, loss: 1.292636, train acc: 0.903792
+Test 47, loss: 1.469620, test acc: 0.791117
+best: 0.797
+Train 48, loss: 1.286737, train acc: 0.910376
+Test 48, loss: 1.532069, test acc: 0.766135
+best: 0.797
+Train 49, loss: 1.284748, train acc: 0.910200
+Test 49, loss: 1.485057, test acc: 0.785566
+best: 0.797
+Train 50, loss: 1.273978, train acc: 0.915818
+Test 50, loss: 1.465332, test acc: 0.793199
+best: 0.797
+Train 51, loss: 1.270974, train acc: 0.914326
+Test 51, loss: 1.497939, test acc: 0.784525
+best: 0.797
+Train 52, loss: 1.266479, train acc: 0.919329
+Test 52, loss: 1.498519, test acc: 0.773421
+best: 0.797
+Train 53, loss: 1.267824, train acc: 0.919505
+Test 53, loss: 1.465038, test acc: 0.800486
+best: 0.800
+Train 54, loss: 1.268482, train acc: 0.919768
+Test 54, loss: 1.569891, test acc: 0.736294
+best: 0.800
+Train 55, loss: 1.259149, train acc: 0.922753
+Test 55, loss: 1.508454, test acc: 0.777585
+best: 0.800
+Train 56, loss: 1.253875, train acc: 0.928195
+Test 56, loss: 1.500185, test acc: 0.768563
+best: 0.800
+Train 57, loss: 1.255011, train acc: 0.923543
+Test 57, loss: 1.445511, test acc: 0.804303
+best: 0.804
+Train 58, loss: 1.253234, train acc: 0.928985
+Test 58, loss: 1.474639, test acc: 0.789382
+best: 0.804
+Train 59, loss: 1.247178, train acc: 0.928810
+Test 59, loss: 1.510651, test acc: 0.768910
+best: 0.804
+Train 60, loss: 1.246236, train acc: 0.930916
+Test 60, loss: 1.556012, test acc: 0.764400
+best: 0.804
+Train 61, loss: 1.240304, train acc: 0.933725
+Test 61, loss: 1.511829, test acc: 0.770645
+best: 0.804
+Train 62, loss: 1.235186, train acc: 0.938202
+Test 62, loss: 1.481022, test acc: 0.792852
+best: 0.804
+Train 63, loss: 1.232503, train acc: 0.937851
+Test 63, loss: 1.474420, test acc: 0.788688
+best: 0.804
+Train 64, loss: 1.230674, train acc: 0.939607
+Test 64, loss: 1.454992, test acc: 0.798751
+best: 0.804
+Train 65, loss: 1.231895, train acc: 0.935569
+Test 65, loss: 1.490886, test acc: 0.780708
+best: 0.804
+Train 66, loss: 1.221540, train acc: 0.944259
+Test 66, loss: 1.479423, test acc: 0.783484
+best: 0.804
+Train 67, loss: 1.225644, train acc: 0.940923
+Test 67, loss: 1.473094, test acc: 0.792158
+best: 0.804
+Train 68, loss: 1.222846, train acc: 0.941626
+Test 68, loss: 1.450791, test acc: 0.807772
+best: 0.808
+Train 69, loss: 1.218442, train acc: 0.945664
+Test 69, loss: 1.433400, test acc: 0.807425
+best: 0.808
+Train 70, loss: 1.216572, train acc: 0.946278
+Test 70, loss: 1.494502, test acc: 0.784872
+best: 0.808
+Train 71, loss: 1.214539, train acc: 0.947683
+Test 71, loss: 1.484803, test acc: 0.793546
+best: 0.808
+Train 72, loss: 1.213784, train acc: 0.946190
+Test 72, loss: 1.505690, test acc: 0.784872
+best: 0.808
+Train 73, loss: 1.207617, train acc: 0.950930
+Test 73, loss: 1.474438, test acc: 0.794240
+best: 0.808
+Train 74, loss: 1.205455, train acc: 0.954793
+Test 74, loss: 1.474813, test acc: 0.804997
+best: 0.808
+Train 75, loss: 1.199985, train acc: 0.955232
+Test 75, loss: 1.437081, test acc: 0.812977
+best: 0.813
+Train 76, loss: 1.198839, train acc: 0.954793
+Test 76, loss: 1.469118, test acc: 0.790076
+best: 0.813
+Train 77, loss: 1.191359, train acc: 0.956812
+Test 77, loss: 1.452060, test acc: 0.807078
+best: 0.813
+Train 78, loss: 1.193997, train acc: 0.957514
+Test 78, loss: 1.436162, test acc: 0.810548
+best: 0.813
+Train 79, loss: 1.193407, train acc: 0.957777
+Test 79, loss: 1.437887, test acc: 0.806037
+best: 0.813
+Train 80, loss: 1.183486, train acc: 0.962605
+Test 80, loss: 1.429965, test acc: 0.816100
+best: 0.816
+Train 81, loss: 1.184215, train acc: 0.960762
+Test 81, loss: 1.422260, test acc: 0.814365
+best: 0.816
+Train 82, loss: 1.188472, train acc: 0.959270
+Test 82, loss: 1.481422, test acc: 0.781055
+best: 0.816
+Train 83, loss: 1.180955, train acc: 0.964098
+Test 83, loss: 1.455508, test acc: 0.796669
+best: 0.816
+Train 84, loss: 1.182541, train acc: 0.961903
+Test 84, loss: 1.476535, test acc: 0.792158
+best: 0.816
+Train 85, loss: 1.174562, train acc: 0.968311
+Test 85, loss: 1.486496, test acc: 0.790423
+best: 0.816
+Train 86, loss: 1.171421, train acc: 0.968662
+Test 86, loss: 1.454859, test acc: 0.813324
+best: 0.816
+Train 87, loss: 1.170848, train acc: 0.967697
+Test 87, loss: 1.447323, test acc: 0.812283
+best: 0.816
+Train 88, loss: 1.166432, train acc: 0.971032
+Test 88, loss: 1.452366, test acc: 0.807772
+best: 0.816
+Train 89, loss: 1.166997, train acc: 0.970242
+Test 89, loss: 1.429065, test acc: 0.807772
+best: 0.816
+Train 90, loss: 1.165993, train acc: 0.969803
+Test 90, loss: 1.438606, test acc: 0.810548
+best: 0.816
+Train 91, loss: 1.162716, train acc: 0.972612
+Test 91, loss: 1.448261, test acc: 0.796322
+best: 0.816
+Train 92, loss: 1.166073, train acc: 0.971383
+Test 92, loss: 1.424966, test acc: 0.814018
+best: 0.816
+Train 93, loss: 1.163030, train acc: 0.971647
+Test 93, loss: 1.470448, test acc: 0.794587
+best: 0.816
+Train 94, loss: 1.157995, train acc: 0.973139
+Test 94, loss: 1.438710, test acc: 0.799792
+best: 0.816
+Train 95, loss: 1.154928, train acc: 0.975509
+Test 95, loss: 1.452391, test acc: 0.792852
+best: 0.816
+Train 96, loss: 1.156317, train acc: 0.975509
+Test 96, loss: 1.425048, test acc: 0.812283
+best: 0.816
+Train 97, loss: 1.154554, train acc: 0.976650
+Test 97, loss: 1.419837, test acc: 0.818876
+best: 0.819
+Train 98, loss: 1.148304, train acc: 0.979547
+Test 98, loss: 1.426700, test acc: 0.812630
+best: 0.819
+Train 99, loss: 1.144487, train acc: 0.979986
+Test 99, loss: 1.432969, test acc: 0.814365
+best: 0.819
+Train 100, loss: 1.146535, train acc: 0.980776
+Test 100, loss: 1.425808, test acc: 0.810201
+best: 0.819
+Train 101, loss: 1.141305, train acc: 0.980952
+Test 101, loss: 1.432300, test acc: 0.812283
+best: 0.819
+Train 102, loss: 1.142659, train acc: 0.981654
+Test 102, loss: 1.413565, test acc: 0.817835
+best: 0.819
+Train 103, loss: 1.140294, train acc: 0.980513
+Test 103, loss: 1.384244, test acc: 0.835184
+best: 0.835
+Train 104, loss: 1.138752, train acc: 0.982005
+Test 104, loss: 1.418002, test acc: 0.817835
+best: 0.835
+Train 105, loss: 1.138067, train acc: 0.982356
+Test 105, loss: 1.393602, test acc: 0.827550
+best: 0.835
+Train 106, loss: 1.135364, train acc: 0.983673
+Test 106, loss: 1.426730, test acc: 0.812283
+best: 0.835
+Train 107, loss: 1.134588, train acc: 0.984375
+Test 107, loss: 1.430602, test acc: 0.804650
+best: 0.835
+Train 108, loss: 1.128485, train acc: 0.986657
+Test 108, loss: 1.410084, test acc: 0.816794
+best: 0.835
+Train 109, loss: 1.129436, train acc: 0.986394
+Test 109, loss: 1.430057, test acc: 0.810548
+best: 0.835
+Train 110, loss: 1.127146, train acc: 0.987623
+Test 110, loss: 1.409594, test acc: 0.816100
+best: 0.835
+Train 111, loss: 1.126038, train acc: 0.985779
+Test 111, loss: 1.418564, test acc: 0.816100
+best: 0.835
+Train 112, loss: 1.125215, train acc: 0.986657
+Test 112, loss: 1.412581, test acc: 0.816447
+best: 0.835
+Train 113, loss: 1.123539, train acc: 0.987711
+Test 113, loss: 1.421626, test acc: 0.808466
+best: 0.835
+Train 114, loss: 1.123104, train acc: 0.987184
+Test 114, loss: 1.405662, test acc: 0.818876
+best: 0.835
+Train 115, loss: 1.121284, train acc: 0.989027
+Test 115, loss: 1.381644, test acc: 0.835184
+best: 0.835
+Train 116, loss: 1.118865, train acc: 0.989203
+Test 116, loss: 1.392686, test acc: 0.830673
+best: 0.835
+Train 117, loss: 1.115730, train acc: 0.989817
+Test 117, loss: 1.379641, test acc: 0.831367
+best: 0.835
+Train 118, loss: 1.116809, train acc: 0.989730
+Test 118, loss: 1.431710, test acc: 0.807078
+best: 0.835
+Train 119, loss: 1.112971, train acc: 0.991046
+Test 119, loss: 1.419822, test acc: 0.812977
+best: 0.835
+Train 120, loss: 1.110285, train acc: 0.991573
+Test 120, loss: 1.393401, test acc: 0.828938
+best: 0.835
+Train 121, loss: 1.113644, train acc: 0.990607
+Test 121, loss: 1.402016, test acc: 0.826162
+best: 0.835
+Train 122, loss: 1.111329, train acc: 0.990871
+Test 122, loss: 1.385393, test acc: 0.831714
+best: 0.835
+Train 123, loss: 1.107854, train acc: 0.992714
+Test 123, loss: 1.400434, test acc: 0.826162
+best: 0.835
+Train 124, loss: 1.106692, train acc: 0.992539
+Test 124, loss: 1.398074, test acc: 0.818182
+best: 0.835
+Train 125, loss: 1.102930, train acc: 0.994909
+Test 125, loss: 1.401732, test acc: 0.823734
+best: 0.835
+Train 126, loss: 1.104595, train acc: 0.992802
+Test 126, loss: 1.393230, test acc: 0.828938
+best: 0.835
+Train 127, loss: 1.101847, train acc: 0.994206
+Test 127, loss: 1.385213, test acc: 0.829979
+best: 0.835
+Train 128, loss: 1.099925, train acc: 0.995348
+Test 128, loss: 1.370153, test acc: 0.842817
+best: 0.843
+Train 129, loss: 1.100555, train acc: 0.994645
+Test 129, loss: 1.394225, test acc: 0.827897
+best: 0.843
+Train 130, loss: 1.098911, train acc: 0.994645
+Test 130, loss: 1.381658, test acc: 0.832408
+best: 0.843
+Train 131, loss: 1.097938, train acc: 0.994821
+Test 131, loss: 1.420300, test acc: 0.810548
+best: 0.843
+Train 132, loss: 1.097749, train acc: 0.994996
+Test 132, loss: 1.391718, test acc: 0.831714
+best: 0.843
+Train 133, loss: 1.095544, train acc: 0.995348
+Test 133, loss: 1.400074, test acc: 0.822346
+best: 0.843
+Train 134, loss: 1.094835, train acc: 0.995962
+Test 134, loss: 1.383707, test acc: 0.837266
+best: 0.843
+Train 135, loss: 1.091304, train acc: 0.996752
+Test 135, loss: 1.380627, test acc: 0.833796
+best: 0.843
+Train 136, loss: 1.092416, train acc: 0.996577
+Test 136, loss: 1.370796, test acc: 0.839001
+best: 0.843
+Train 137, loss: 1.089296, train acc: 0.997103
+Test 137, loss: 1.401272, test acc: 0.823040
+best: 0.843
+Train 138, loss: 1.089146, train acc: 0.996401
+Test 138, loss: 1.382019, test acc: 0.835878
+best: 0.843
+Train 139, loss: 1.087663, train acc: 0.997893
+Test 139, loss: 1.383692, test acc: 0.838307
+best: 0.843
+Train 140, loss: 1.088143, train acc: 0.997103
+Test 140, loss: 1.392259, test acc: 0.825121
+best: 0.843
+Train 141, loss: 1.084701, train acc: 0.998420
+Test 141, loss: 1.396134, test acc: 0.828591
+best: 0.843
+Train 142, loss: 1.084102, train acc: 0.998420
+Test 142, loss: 1.384333, test acc: 0.832755
+best: 0.843
+Train 143, loss: 1.085474, train acc: 0.997191
+Test 143, loss: 1.397608, test acc: 0.825121
+best: 0.843
+Train 144, loss: 1.085382, train acc: 0.997718
+Test 144, loss: 1.388765, test acc: 0.832408
+best: 0.843
+Train 145, loss: 1.083101, train acc: 0.998157
+Test 145, loss: 1.373355, test acc: 0.839348
+best: 0.843
+Train 146, loss: 1.082588, train acc: 0.998332
+Test 146, loss: 1.376126, test acc: 0.838654
+best: 0.843
+Train 147, loss: 1.080571, train acc: 0.997630
+Test 147, loss: 1.375480, test acc: 0.840042
+best: 0.843
+Train 148, loss: 1.080309, train acc: 0.998683
+Test 148, loss: 1.366215, test acc: 0.845940
+best: 0.846
+Train 149, loss: 1.078955, train acc: 0.998859
+Test 149, loss: 1.382859, test acc: 0.834143
+best: 0.846
+Train 150, loss: 1.079088, train acc: 0.998508
+Test 150, loss: 1.365519, test acc: 0.841777
+best: 0.846
+Train 151, loss: 1.077758, train acc: 0.998596
+Test 151, loss: 1.359197, test acc: 0.848022
+best: 0.848
+Train 152, loss: 1.077243, train acc: 0.998683
+Test 152, loss: 1.371451, test acc: 0.840736
+best: 0.848
+Train 153, loss: 1.077576, train acc: 0.998244
+Test 153, loss: 1.375263, test acc: 0.836919
+best: 0.848
+Train 154, loss: 1.076449, train acc: 0.998420
+Test 154, loss: 1.377360, test acc: 0.834837
+best: 0.848
+Train 155, loss: 1.075774, train acc: 0.998859
+Test 155, loss: 1.369093, test acc: 0.841430
+best: 0.848
+Train 156, loss: 1.076599, train acc: 0.998508
+Test 156, loss: 1.373637, test acc: 0.836572
+best: 0.848
+Train 157, loss: 1.073837, train acc: 0.998947
+Test 157, loss: 1.359878, test acc: 0.841430
+best: 0.848
+Train 158, loss: 1.073765, train acc: 0.999210
+Test 158, loss: 1.358611, test acc: 0.846634
+best: 0.848
+Train 159, loss: 1.073523, train acc: 0.999034
+Test 159, loss: 1.360770, test acc: 0.844552
+best: 0.848
+Train 160, loss: 1.072550, train acc: 0.999386
+Test 160, loss: 1.369463, test acc: 0.841083
+best: 0.848
+Train 161, loss: 1.072682, train acc: 0.999386
+Test 161, loss: 1.374146, test acc: 0.836919
+best: 0.848
+Train 162, loss: 1.071685, train acc: 0.999298
+Test 162, loss: 1.367580, test acc: 0.837960
+best: 0.848
+Train 163, loss: 1.071456, train acc: 0.999298
+Test 163, loss: 1.368916, test acc: 0.838654
+best: 0.848
+Train 164, loss: 1.070838, train acc: 0.999034
+Test 164, loss: 1.364068, test acc: 0.840389
+best: 0.848
+Train 165, loss: 1.069196, train acc: 0.999561
+Test 165, loss: 1.365807, test acc: 0.842817
+best: 0.848
+Train 166, loss: 1.069321, train acc: 0.999210
+Test 166, loss: 1.373613, test acc: 0.837613
+best: 0.848
+Train 167, loss: 1.068338, train acc: 0.999386
+Test 167, loss: 1.373434, test acc: 0.837613
+best: 0.848
+Train 168, loss: 1.068905, train acc: 0.999210
+Test 168, loss: 1.369949, test acc: 0.841777
+best: 0.848
+Train 169, loss: 1.069325, train acc: 0.999561
+Test 169, loss: 1.366570, test acc: 0.841430
+best: 0.848
+Train 170, loss: 1.067838, train acc: 0.999561
+Test 170, loss: 1.358390, test acc: 0.847675
+best: 0.848
+Train 171, loss: 1.068687, train acc: 0.999561
+Test 171, loss: 1.358659, test acc: 0.847675
+best: 0.848
+Train 172, loss: 1.066504, train acc: 0.999824
+Test 172, loss: 1.365963, test acc: 0.841777
+best: 0.848
+Train 173, loss: 1.066685, train acc: 0.999824
+Test 173, loss: 1.363867, test acc: 0.841777
+best: 0.848
+Train 174, loss: 1.066850, train acc: 0.999737
+Test 174, loss: 1.362122, test acc: 0.843511
+best: 0.848
+Train 175, loss: 1.067212, train acc: 0.999298
+Test 175, loss: 1.363723, test acc: 0.844552
+best: 0.848
+Train 176, loss: 1.066483, train acc: 0.999386
+Test 176, loss: 1.365895, test acc: 0.842817
+best: 0.848
+Train 177, loss: 1.067091, train acc: 0.999561
+Test 177, loss: 1.365786, test acc: 0.840736
+best: 0.848
+Train 178, loss: 1.067013, train acc: 0.999561
+Test 178, loss: 1.364690, test acc: 0.842124
+best: 0.848
+Train 179, loss: 1.066311, train acc: 0.999649
+Test 179, loss: 1.370372, test acc: 0.840736
+best: 0.848
+Train 180, loss: 1.065602, train acc: 0.999737
+Test 180, loss: 1.365779, test acc: 0.841083
+best: 0.848
+Train 181, loss: 1.065808, train acc: 0.999649
+Test 181, loss: 1.361162, test acc: 0.842471
+best: 0.848
+Train 182, loss: 1.065068, train acc: 0.999473
+Test 182, loss: 1.364222, test acc: 0.845593
+best: 0.848
+Train 183, loss: 1.065549, train acc: 0.999649
+Test 183, loss: 1.362329, test acc: 0.844899
+best: 0.848
+Train 184, loss: 1.064901, train acc: 0.999737
+Test 184, loss: 1.361135, test acc: 0.843511
+best: 0.848
+Train 185, loss: 1.064766, train acc: 0.999649
+Test 185, loss: 1.365617, test acc: 0.843164
+best: 0.848
+Train 186, loss: 1.064987, train acc: 0.999649
+Test 186, loss: 1.359390, test acc: 0.848716
+best: 0.849
+Train 187, loss: 1.064730, train acc: 0.999824
+Test 187, loss: 1.364910, test acc: 0.843511
+best: 0.849
+Train 188, loss: 1.063402, train acc: 1.000000
+Test 188, loss: 1.357494, test acc: 0.848716
+best: 0.849
+Train 189, loss: 1.064109, train acc: 1.000000
+Test 189, loss: 1.365179, test acc: 0.843164
+best: 0.849
+Train 190, loss: 1.064479, train acc: 0.999649
+Test 190, loss: 1.362943, test acc: 0.849063
+best: 0.849
+Train 191, loss: 1.064283, train acc: 0.999737
+Test 191, loss: 1.359793, test acc: 0.847675
+best: 0.849
+Train 192, loss: 1.064065, train acc: 0.999824
+Test 192, loss: 1.362747, test acc: 0.843858
+best: 0.849
+Train 193, loss: 1.064414, train acc: 0.999473
+Test 193, loss: 1.356089, test acc: 0.848022
+best: 0.849
+Train 194, loss: 1.064805, train acc: 0.999473
+Test 194, loss: 1.360396, test acc: 0.849757
+best: 0.850
+Train 195, loss: 1.063640, train acc: 0.999649
+Test 195, loss: 1.362847, test acc: 0.844552
+best: 0.850
+Train 196, loss: 1.064750, train acc: 0.999473
+Test 196, loss: 1.362311, test acc: 0.846287
+best: 0.850
+Train 197, loss: 1.063672, train acc: 0.999737
+Test 197, loss: 1.359130, test acc: 0.847328
+best: 0.850
+Train 198, loss: 1.063753, train acc: 0.999737
+Test 198, loss: 1.359271, test acc: 0.849063
+best: 0.850
+Train 199, loss: 1.063595, train acc: 0.999824
+Test 199, loss: 1.359410, test acc: 0.848022
+best: 0.850
